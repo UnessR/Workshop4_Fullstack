@@ -1,0 +1,20 @@
+body { font-family: Arial; background: #f4f4f4; }
+        .container {
+            width: 400px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 5px;
+        }
+        label { display: block; margin-top: 10px; }
+        input { width: 100%; padding: 8px; }
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+        }
+        .error { color: red; font-size: 14px; }
+        .success { color: green; font-size: 16px; }
